@@ -1,0 +1,5 @@
+/* BUG #2 FIX: Removed max-width constraint that was blocking full-screen dashboards */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
